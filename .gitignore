@@ -1,0 +1,18 @@
+﻿# Python caches
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Virtual envs
+.venv/
+api_env/
+env/
+venv/
+
+# Reports / artifacts
+report.html
+reports/
+
+# IDE
+.idea/
+.vscode/
